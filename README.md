@@ -2,6 +2,8 @@
 
 An open-source, local-first video processing toolkit for creators.
 
+[راهنمای نصب فارسی و دری](docs/quickstart-fa.md) · [Contributing](CONTRIBUTING.md)
+
 ## Features
 
 - Trim videos by start time and duration.
